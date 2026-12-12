@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this literature catalog, please cite it as follows."
+type: dataset
+title: "A review about lightweight deepfake audio detection"
+authors:
+  - family-names: "21Q017"
+    given-names: ""
+date-released: 2026-12-12
+version: "0.1.0"
+license: CC0-1.0
+keywords:
+  - audio deepfake detection
+  - speech anti-spoofing
+  - knowledge distillation
+  - lightweight neural networks
+  - model compression
+  - literature catalog
+repository-code: "https://github.com/21Q017/lightweight-deepfake-audio-detection-review"
+url: "https://github.com/21Q017/lightweight-deepfake-audio-detection-review"
