@@ -1,0 +1,23 @@
+Table 8 Route 1 (38, 13, 11, 5, 15)
+Table 8 Route 2 (18, 4, 1, 1, 5)
+Table 8 Route 3 (14, 3, 3, 1, 8)
+Table 8 All (70, 20, 15, 7, 28)
+Table 14 1 5 13 None
+Table 14 4 9 13 None
+Table 14 8 7 13 7
+Table 14 16 8 13 None
+Table 14 32 8 13 None
+Table 14 64 9 13 9
+Table 14 128 9 13 None
+Table 14 256 7 10 None
+Non-source (excl. LA19_eval) 64 6 of 10
+Non-source (excl. LA19_eval) 8 4 of 10
+aasist_raw 48.37 48.33
+whisper_base 22.04 21.8
+wavlm_asv19 34.7 33.42
+wav2vec2_asv19 48.76 48.9
+hubert_asv19 30.49 32.97
+aasist_la 27.2 27.47
+aasist_df 26.41 29.56
+xlsr_gustking 17.63 17.71
+Table S3a example 3.666617647058821 4.7236764705882335

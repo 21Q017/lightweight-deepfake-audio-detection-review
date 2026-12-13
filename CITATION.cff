@@ -1,19 +1,31 @@
 cff-version: 1.2.0
-message: "If you use this literature catalog, please cite it as follows."
+message: "If you use this literature catalog or diagnostic pilot artifacts, please cite both the repository and the accompanying review manuscript."
 type: dataset
-title: "A review about lightweight deepfake audio detection"
+title: "Lightweight deepfake audio detection: A scoping review of knowledge distillation, model compression and inference cost (Literature Catalog & Diagnostic Pilot Artifacts)"
 authors:
-  - family-names: "21Q017"
-    given-names: ""
-date-released: 2026-12-12
-version: "0.1.0"
+  - family-names: "Meng"
+    given-names: "Haoyang"
+    affiliation: "People’s Public Security University of China, Beijing 100032, China"
+  - family-names: "Tang"
+    given-names: "Yunqi"
+    email: "tangyunqi@ppsuc.edu.cn"
+    affiliation: "People’s Public Security University of China, Beijing 100032, China"
+  - family-names: "Sun"
+    given-names: "Yijia"
+    affiliation: "People’s Public Security University of China, Beijing 100032, China"
+  - family-names: "Li"
+    given-names: "Yu"
+    affiliation: "People’s Public Security University of China, Beijing 100032, China"
+date-released: 2026-12-13
+version: "3.0.0"
 license: CC0-1.0
 keywords:
-  - audio deepfake detection
-  - speech anti-spoofing
-  - knowledge distillation
+  - deepfake audio detection
+  - audio anti-spoofing
   - lightweight neural networks
+  - knowledge distillation
   - model compression
-  - literature catalog
+  - self-supervised learning
+  - scoping review
 repository-code: "https://github.com/21Q017/lightweight-deepfake-audio-detection-review"
 url: "https://github.com/21Q017/lightweight-deepfake-audio-detection-review"
